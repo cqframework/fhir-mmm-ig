@@ -1,0 +1,393 @@
+{
+  "resourceType": "ValueSet",
+  "status": "draft",
+  "name": "ValueSetHypertensiveDisordersOfPregnancyICD10",
+  "id": "hypertensive-disorders-pregnancy-ICD",
+  "title": "ValueSet – Hypertensive Disorders of Pregnancy ICD",
+  "description": "This value set includes terms related to hypertensive disorders of pregnancy which include pre-existing hypertension, chronic hypertension, hypertensive chronic kidney disease, essential hypertension, hypertension diagnosed during the course of pregnancy and diagnoses of pre-eclampsia and eclampsia.",
+  "url": "http://hl7.org/fhir/us/mihr/ValueSet/hypertensive-disorders-pregnancy-ICD",
+  "meta": {
+    "versionId": "7",
+    "lastUpdated": "2022-03-01T17:34:08.569+00:00",
+    "source": "#SooQ5o4wacYGudiF"
+  },
+  "experimental": false,
+  "copyright": "ICD-10-cm",
+  "compose": {
+    "include": [
+      {
+        "system": "http://hl7.org/fhir/sid/icd-10-cm",
+        "concept": [
+          {
+            "code": "O10.01",
+            "display": "Pre-existing essential hypertension complicating pregnancy,"
+          },
+          {
+            "code": "O10.011",
+            "display": "Pre-existing essential hypertension complicating pregnancy, first trimester"
+          },
+          {
+            "code": "O10.012",
+            "display": "Pre-existing essential hypertension complicating pregnancy, second trimester"
+          },
+          {
+            "code": "O10.013",
+            "display": "Pre-existing essential hypertension complicating pregnancy, third trimester"
+          },
+          {
+            "code": "O10.019",
+            "display": "Pre-existing essential hypertension complicating pregnancy, unspecified trimester"
+          },
+          {
+            "code": "O10.02",
+            "display": "Pre-existing essential hypertension complicating childbirth"
+          },
+          {
+            "code": "O10.03",
+            "display": "Pre-existing essential hypertension complicating the puerperium"
+          },
+          {
+            "code": "O10.11",
+            "display": "Pre-existing hypertensive heart disease complicating pregnancy"
+          },
+          {
+            "code": "O10.111",
+            "display": "Pre-existing hypertensive heart disease complicating pregnancy, first trimester"
+          },
+          {
+            "code": "O10.112",
+            "display": "Pre-existing hypertensive heart disease complicating pregnancy, second trimester"
+          },
+          {
+            "code": "O10.113",
+            "display": "Pre-existing hypertensive heart disease complicating pregnancy, third trimester"
+          },
+          {
+            "code": "O10.119",
+            "display": "Pre-existing hypertensive heart disease complicating pregnancy, unspecified trimester"
+          },
+          {
+            "code": "O10.12",
+            "display": "Pre-existing hypertensive heart disease complicating childbirth"
+          },
+          {
+            "code": "O10.13",
+            "display": "Pre-existing hypertensive heart disease complicating the puerperium"
+          },
+          {
+            "code": "O10.211",
+            "display": "Pre-existing hypertensive chronic kidney disease complicating pregnancy, first trimester"
+          },
+          {
+            "code": "O10.212",
+            "display": "Pre-existing hypertensive chronic kidney disease complicating pregnancy, second trimester"
+          },
+          {
+            "code": "O10.213",
+            "display": "Pre-existing hypertensive chronic kidney disease complicating pregnancy, third trimester"
+          },
+          {
+            "code": "O10.219",
+            "display": "Pre-existing hypertensive chronic kidney disease complicating pregnancy, unspecified trimester"
+          },
+          {
+            "code": "O10.22",
+            "display": "Pre-existing hypertensive chronic kidney disease complicating childbirth"
+          },
+          {
+            "code": "O10.23",
+            "display": "Pre-existing hypertensive chronic kidney disease complicating the puerperium"
+          },
+          {
+            "code": "O10.311",
+            "display": "Pre-existing hypertensive heart and chronic kidney disease complicating pregnancy, first trimester"
+          },
+          {
+            "code": "O10.312",
+            "display": "Pre-existing hypertensive heart and chronic kidney disease complicating pregnancy, second trimester"
+          },
+          {
+            "code": "O10.313",
+            "display": "Pre-existing hypertensive heart and chronic kidney disease complicating pregnancy, third trimester"
+          },
+          {
+            "code": "O10.319",
+            "display": "Pre-existing hypertensive heart and chronic kidney disease complicating pregnancy, unspecified trimester"
+          },
+          {
+            "code": "O10.32",
+            "display": "Pre-existing hypertensive heart and chronic kidney disease complicating childbirth"
+          },
+          {
+            "code": "O10.33",
+            "display": "Pre-existing hypertensive heart and chronic kidney disease complicating the puerperium"
+          },
+          {
+            "code": "O10.41",
+            "display": "Pre-existing secondary hypertension complicating pregnancy"
+          },
+          {
+            "code": "O10.411",
+            "display": "Pre-existing secondary hypertension complicating pregnancy, first trimester"
+          },
+          {
+            "code": "O10.412",
+            "display": "Pre-existing secondary hypertension complicating pregnancy, second trimester"
+          },
+          {
+            "code": "O10.413",
+            "display": "Pre-existing secondary hypertension complicating pregnancy, third trimester"
+          },
+          {
+            "code": "O10.419",
+            "display": "Pre-existing secondary hypertension complicating pregnancy, unspecified trimester"
+          },
+          {
+            "code": "O10.42",
+            "display": "Pre-existing secondary hypertension complicating childbirth"
+          },
+          {
+            "code": "O10.43",
+            "display": "Pre-existing secondary hypertension complicating the puerperium"
+          },
+          {
+            "code": "O10.91",
+            "display": "Unspecified pre-existing hypertension complicating pregnancy"
+          },
+          {
+            "code": "O10.911",
+            "display": "Unspecified pre-existing hypertension complicating pregnancy, first trimester"
+          },
+          {
+            "code": "O10.912",
+            "display": "Unspecified pre-existing hypertension complicating pregnancy, second trimester"
+          },
+          {
+            "code": "O10.913",
+            "display": "Unspecified pre-existing hypertension complicating pregnancy, third trimester"
+          },
+          {
+            "code": "O10.919",
+            "display": "Unspecified pre-existing hypertension complicating pregnancy, unspecified trimester"
+          },
+          {
+            "code": "O10.92",
+            "display": "Unspecified pre-existing hypertension complicating childbirth"
+          },
+          {
+            "code": "O10.93",
+            "display": "Unspecified pre-existing hypertension complicating the puerperium"
+          },
+          {
+            "code": "O11",
+            "display": "Pre-existing hypertension with pre-eclampsia"
+          },
+          {
+            "code": "O11.1",
+            "display": "Pre-existing hypertension with pre-eclampsia, first trimester"
+          },
+          {
+            "code": "O11.2",
+            "display": "Pre-existing hypertension with pre-eclampsia, second trimester"
+          },
+          {
+            "code": "O11.3",
+            "display": "Pre-existing hypertension with pre-eclampsia, third trimester"
+          },
+          {
+            "code": "O11.4",
+            "display": "Pre-existing hypertension with pre-eclampsia, complicating childbirth"
+          },
+          {
+            "code": "O11.5",
+            "display": "Pre-existing hypertension with pre-eclampsia, complicating the puerperium"
+          },
+          {
+            "code": "O11.9",
+            "display": "Pre-existing hypertension with pre-eclampsia, unspecified trimester"
+          },
+          {
+            "code": "O13",
+            "display": "Gestational [pregnancy-induced] hypertension without significant proteinuria"
+          },
+          {
+            "code": "O13.1",
+            "display": "Gestational [pregnancy-induced] hypertension without significant proteinuria, first trimester"
+          },
+          {
+            "code": "O13.2",
+            "display": "Gestational [pregnancy-induced] hypertension without significant proteinuria, second trimester"
+          },
+          {
+            "code": "O13.3",
+            "display": "Gestational [pregnancy-induced] hypertension without significant proteinuria, third trimester"
+          },
+          {
+            "code": "O13.4",
+            "display": "Gestational [pregnancy-induced] hypertension without significant proteinuria, complicating childbirth"
+          },
+          {
+            "code": "O13.5",
+            "display": "Gestational [pregnancy-induced] hypertension without significant proteinuria, complicating the puerperium"
+          },
+          {
+            "code": "O13.9",
+            "display": "Gestational [pregnancy-induced] hypertension without significant proteinuria, unspecified trimester"
+          },
+          {
+            "code": "O14.00",
+            "display": "Mild to moderate pre-eclampsia, unspecified trimester"
+          },
+          {
+            "code": "O14.02",
+            "display": "Mild to moderate pre-eclampsia, second trimester"
+          },
+          {
+            "code": "O14.03",
+            "display": "Mild to moderate pre-eclampsia, third trimester"
+          },
+          {
+            "code": "O14.04",
+            "display": "Mild to moderate pre-eclampsia, complicating childbirth"
+          },
+          {
+            "code": "O14.05",
+            "display": "Mild to moderate pre-eclampsia, complicating the puerperium"
+          },
+          {
+            "code": "O14.1",
+            "display": "Severe pre-eclampsia"
+          },
+          {
+            "code": "O14.10",
+            "display": "Severe pre-eclampsia, unspecified trimester"
+          },
+          {
+            "code": "O14.12",
+            "display": "Severe pre-eclampsia, second trimester"
+          },
+          {
+            "code": "O14.13",
+            "display": "Severe pre-eclampsia, third trimester"
+          },
+          {
+            "code": "O14.14",
+            "display": "Severe pre-eclampsia complicating childbirth"
+          },
+          {
+            "code": "O14.15",
+            "display": "Severe pre-eclampsia, complicating the puerperium"
+          },
+          {
+            "code": "O14.2",
+            "display": "HELLP syndrome"
+          },
+          {
+            "code": "O14.20",
+            "display": "HELLP syndrome (HELLP), unspecified trimester"
+          },
+          {
+            "code": "O14.22",
+            "display": "HELLP syndrome (HELLP), second trimester"
+          },
+          {
+            "code": "O14.23",
+            "display": "HELLP syndrome (HELLP), third trimester"
+          },
+          {
+            "code": "O14.24",
+            "display": "HELLP syndrome, complicating childbirth"
+          },
+          {
+            "code": "O14.25",
+            "display": "HELLP syndrome, complicating the puerperium"
+          },
+          {
+            "code": "O14.9",
+            "display": "Unspecified pre-eclampsia"
+          },
+          {
+            "code": "O14.90",
+            "display": "Unspecified pre-eclampsia, unspecified trimester"
+          },
+          {
+            "code": "O14.92",
+            "display": "Unspecified pre-eclampsia, second trimester"
+          },
+          {
+            "code": "O14.93",
+            "display": "Unspecified pre-eclampsia, third trimester"
+          },
+          {
+            "code": "O14.94",
+            "display": "Unspecified pre-eclampsia, complicating childbirth"
+          },
+          {
+            "code": "O14.95",
+            "display": "Unspecified pre-eclampsia, complicating the puerperium"
+          },
+          {
+            "code": "O15",
+            "display": "Eclampsia"
+          },
+          {
+            "code": "O15.0",
+            "display": "Eclampsia complicating pregnancy"
+          },
+          {
+            "code": "O15.00",
+            "display": "Eclampsia complicating pregnancy, unspecified trimester"
+          },
+          {
+            "code": "O15.02",
+            "display": "Eclampsia complicating pregnancy, second trimester"
+          },
+          {
+            "code": "O15.03",
+            "display": "Eclampsia complicating pregnancy, third trimester"
+          },
+          {
+            "code": "O15.1",
+            "display": "Eclampsia complicating labor"
+          },
+          {
+            "code": "O15.2",
+            "display": "Eclampsia complicating the puerperium"
+          },
+          {
+            "code": "O15.9",
+            "display": "Eclampsia, unspecified as to time period"
+          },
+          {
+            "code": "O16",
+            "display": "Unspecified maternal hypertension"
+          },
+          {
+            "code": "O16.1",
+            "display": "Unspecified maternal hypertension, first trimester"
+          },
+          {
+            "code": "O16.2",
+            "display": "Unspecified maternal hypertension, second trimester"
+          },
+          {
+            "code": "O16.3",
+            "display": "Unspecified maternal hypertension, third trimester"
+          },
+          {
+            "code": "O16.4",
+            "display": "Unspecified maternal hypertension, complicating childbirth"
+          },
+          {
+            "code": "O16.5",
+            "display": "Unspecified maternal hypertension, complicating the puerperium"
+          },
+          {
+            "code": "O16.9",
+            "display": "Unspecified maternal hypertension, unspecified trimester"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "resourceType": "Device",
+  "id": "cqf-tooling",
+  "meta": {
+    "versionId": "1",
+    "lastUpdated": "2022-11-08T16:49:04.198+00:00",
+    "source": "#vUw3IV32b89RNFOq",
+    "profile": [
+      "http://hl7.org/fhir/us/cqfmeasures/StructureDefinition/device-softwaresystem-cqfm"
+    ]
+  },
+  "url": "http://hl7.org/fhir/us/mihr/Device/cqf-tooling",
+  "deviceName": [
+    {
+      "type": "manufacturer-name",
+      "name": "cqf-tooling"
+    }
+  ],
+  "manufacturer": "CQFramework",
+  "type": {
+    "coding": [
+      {
+        "code": "tooling",
+        "system": "http://hl7.org/fhir/us/cqfmeasures/CodeSystem/software-system-type"
+      }
+    ]
+  },
+  "version": [
+    {
+      "value": "1.4.1"
+    }
+  ]
+}

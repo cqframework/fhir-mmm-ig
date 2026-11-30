@@ -1,0 +1,457 @@
+{
+  "resourceType": "ImplementationGuide",
+  "id": "hl7-fhir-us-mihr",
+  "url": "http://hl7.org/fhir/us/mihr/ImplementationGuide/hl7-fhir-us-mihr",
+  "version": "1.0.0",
+  "name": "MaternalInfantHealthResearch",
+  "title": "Longitudinal Maternal & Infant Health Information for Research",
+  "status": "draft",
+  "contact": [
+    {
+      "name": "HL7 International",
+      "telecom": [
+        {
+          "system": "url",
+          "value": "http://www.hl7.org/Special/committees/pher/index.cfm"
+        }
+      ]
+    }
+  ],
+  "jurisdiction": [
+    {
+      "coding": [
+        {
+          "code": "US",
+          "system": "urn:iso:std:iso:3166",
+          "display": "United States of America"
+        }
+      ]
+    }
+  ],
+  "packageId": "hl7-fhir-us-mihr",
+  "license": "CC0-1.0",
+  "fhirVersion": [
+    "4.0.1"
+  ],
+  "dependsOn": [
+    {
+      "id": "uscore",
+      "packageId": "hl7.fhir.us.core",
+      "uri": "http://hl7.org/fhir/us/core/ImplementationGuide/hl7.fhir.us.core#5.0.1",
+      "version": "5.0.1"
+    },
+    {
+      "id": "hl7fhirusvrcommonlibrary",
+      "packageId": "hl7.fhir.us.vr-common-library",
+      "uri": "http://hl7.org/fhir/us/vr-common-library/ImplementationGuide/hl7.fhir.us.vr-common-library#1.0.0",
+      "version": "1.0.0"
+    },
+    {
+      "id": "hl7fhirusbfdr",
+      "packageId": "hl7.fhir.us.bfdr",
+      "uri": "http://hl7.org/fhir/us/bfdr/ImplementationGuide/hl7.fhir.us.bfdr#1.0.0",
+      "version": "1.0.0"
+    },
+    {
+      "id": "usnlmvsac",
+      "packageId": "us.nlm.vsac",
+      "uri": "http://fhir.org/packages/us.nlm.vsac/ImplementationGuide/us.nlm.vsac",
+      "version": "0.9.0"
+    },
+    {
+      "id": "fhircqfcommon",
+      "packageId": "fhir.cqf.common",
+      "uri": "http://fhir.org/guides/cqf/common/ImplementationGuide/fhir.cqf.common#4.0.1",
+      "version": "4.0.1"
+    },
+    {
+      "id": "qmi",
+      "packageId": "hl7.fhir.us.cqfmeasures",
+      "uri": "http://hl7.org/fhir/us/cqfmeasures/ImplementationGuide/hl7.fhir.us.cqfmeasures#3.0.0",
+      "version": "3.0.0"
+    }
+  ],
+  "definition": {
+    "grouping": [
+      {
+        "id": "GroupMeasureHDP",
+        "name": "Hypertensive Disorders of Pregnancy Measure Examples",
+        "description": "Group of Resources pertinent to the Hypertensive Disorders of Pregnancy cohort"
+      },
+      {
+        "id": "GroupMeasurePAMD",
+        "name": "Pregnancy-Associated Maternal Deaths Measure Examples",
+        "description": "Group of Resources pertinent to Pregnancy-Associated Maternal Deaths"
+      },
+      {
+        "id": "GroupExampleHDP",
+        "name": "Hypertensive Disorders of Pregnancy Clinical Examples",
+        "description": "Group of FHIR resources pertinent to testing/evaluating the Hypertensive Disorders of Pregnancy measure"
+      },
+      {
+        "id": "GroupExamplePAMD",
+        "name": "Pregnancy-Associated Maternal Deaths Clinical Examples",
+        "description": "Group of FHIR resources pertinent to testing/evaluating the Pregnancy-Associated Maternal Deaths measure"
+      }
+    ],
+    "resource": [
+      {
+        "reference": {
+          "reference": "Patient/example-nih-child-pih"
+        },
+        "name": "Child of Mother Patient with Pregnancy-Induced Hypertension",
+        "description": "Example child of a mother Patient with pregnancy-induced hypertension.",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Condition/condition-pregnant-allison-doe-example"
+        },
+        "name": "Condition - Allison Doe pregnancy example",
+        "description": "Example of a pregnancy condition associated with a case of pregnancy-associated maternal death.",
+        "exampleBoolean": true,
+        "groupingId": "GroupExamplePAMD"
+      },
+      {
+        "reference": {
+          "reference": "Condition/condition-miscarriage-birth-allison-doe-example"
+        },
+        "name": "Condition - example of a miscarriage",
+        "description": "Example of a miscarriage during pregnancy.",
+        "exampleBoolean": true,
+        "groupingId": "GroupExamplePAMD"
+      },
+      {
+        "reference": {
+          "reference": "Condition/condition-pregnant-jane-smith-example"
+        },
+        "name": "Condition - Jane Smith pregnancy example",
+        "description": "Example of a pregnancy condition.",
+        "exampleBoolean": true,
+        "groupingId": "GroupExampleHDP"
+      },
+      {
+        "reference": {
+          "reference": "Condition/condition-pih-jane-smith-example"
+        },
+        "name": "Condition - pregnancy-induced hypertension example",
+        "description": "Example of a pregnancy-induced hypertension condition.",
+        "exampleBoolean": true,
+        "groupingId": "GroupExampleHDP"
+      },
+      {
+        "reference": {
+          "reference": "Device/cqf-tooling"
+        },
+        "name": "Device CQF Tooling",
+        "description": "A FHIR Device resource used by the CQF tooling to support $evaluate-measure workflow",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "Encounter/encounter-delivery-jane-smith-example"
+        },
+        "name": "Encounter - Jane Smith example",
+        "description": "Example of an encounter associated with a patient with pregnancy-induced hypertension.",
+        "exampleBoolean": true,
+        "groupingId": "GroupExampleHDP"
+      },
+      {
+        "reference": {
+          "reference": "Encounter/encounter-newborn-child-jane-smith-example"
+        },
+        "name": "Encounter - newborn child of Jane Smith example",
+        "description": "Example of an encounter with a child patient of a mother with pregnancy-induced hypertension.",
+        "exampleBoolean": true,
+        "groupingId": "GroupExampleHDP"
+      },
+      {
+        "reference": {
+          "reference": "Parameters/expansion-parameter-mmm-ig"
+        },
+        "name": "Expansion Parameters - MIHR IG",
+        "description": "This Expansion Parameters specifies the US edition of SNOMED CT reference to US National Library of Medicine maintained module (core metadata concept).",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "FamilyMemberHistory/familymemberhistory-jane-smith-example"
+        },
+        "name": "Family Member History - family member of patient Jane Smith example",
+        "description": "Example of a FamilyMemberHistory related to a case of pregnancy-associated maternal death.",
+        "exampleBoolean": true,
+        "groupingId": "GroupExamplePAMD"
+      },
+      {
+        "reference": {
+          "reference": "Library/PIHCohort"
+        },
+        "name": "Library for Hypertensive Disorders of Pregnancy",
+        "description": "Library for Hypertensive Disorders of Pregnancy. The cql logic for the calculation of mother Patients who are expected to be found within the Hypertensive Disorders of Pregnancy cohort is contained.",
+        "exampleBoolean": false,
+        "groupingId": "GroupMeasureHDP"
+      },
+      {
+        "reference": {
+          "reference": "Library/PAMDeaths"
+        },
+        "name": "Library for Pregnancy Associated Maternal Deaths",
+        "description": "Library for Pregnancy Associated Maternal Deaths",
+        "exampleBoolean": false,
+        "groupingId": "GroupMeasurePAMD"
+      },
+      {
+        "reference": {
+          "reference": "Measure/PIHCohort"
+        },
+        "name": "Measure for Hypertensive Disorders of Pregnancy",
+        "description": "Measure for Hypertensive Disorders of Pregnancy",
+        "exampleBoolean": false,
+        "groupingId": "GroupMeasureHDP"
+      },
+      {
+        "reference": {
+          "reference": "Measure/PAMDeaths"
+        },
+        "name": "Measure for Pregnancy Associated Maternal Deaths",
+        "description": "Measure for Pregnancy Associated Maternal Deaths",
+        "exampleBoolean": false,
+        "groupingId": "GroupMeasurePAMD"
+      },
+      {
+        "reference": {
+          "reference": "Patient/example-nih-mother-pih"
+        },
+        "name": "Mother Patient with Pregnancy-induced Hypertension",
+        "description": "Example mother Patient with pregnancy-induced hypertension.",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Observation/observation-child-john-smith-example"
+        },
+        "name": "Observation - APGAR Score example",
+        "description": "Example of an observation that includes the APGAR score for a child.",
+        "exampleBoolean": true,
+        "groupingId": "GroupExampleHDP"
+      },
+      {
+        "reference": {
+          "reference": "Observation/observation-child-peter-doe-example"
+        },
+        "name": "Observation - Bilirubin Test example",
+        "description": "Example of an observation that includes the results of a bilirubin test.",
+        "exampleBoolean": true,
+        "groupingId": "GroupExampleHDP"
+      },
+      {
+        "reference": {
+          "reference": "Observation/observation-allison-doe-example"
+        },
+        "name": "Observation - example for patient Allison Doe example",
+        "description": "Example of an observation for a case of pregnancy-associated maternal death.",
+        "exampleBoolean": true,
+        "groupingId": "GroupExamplePAMD"
+      },
+      {
+        "reference": {
+          "reference": "Patient/patient-allison-doe-example"
+        },
+        "name": "Patient - Allison Doe",
+        "description": "Example of a case of pregnancy-associated maternal death.",
+        "exampleBoolean": true,
+        "groupingId": "GroupExamplePAMD"
+      },
+      {
+        "reference": {
+          "reference": "Patient/patient-child-bobby-doe-example"
+        },
+        "name": "Patient - child of Allison Doe Example",
+        "description": "Example of a child associated with a case of pregnancy-associated maternal death.",
+        "exampleBoolean": true,
+        "groupingId": "GroupExamplePAMD"
+      },
+      {
+        "reference": {
+          "reference": "Patient/patient-child-peter-doe-example"
+        },
+        "name": "Patient - child of Allison Doe example",
+        "description": "Example of a child associated with a maternal death example patient.",
+        "exampleBoolean": true,
+        "groupingId": "GroupExamplePAMD"
+      },
+      {
+        "reference": {
+          "reference": "Patient/patient-child-john-smith-example"
+        },
+        "name": "Patient - child of Jane Smith example",
+        "description": "Example child patient of a mother with pregnancy-induced hypertension.",
+        "exampleBoolean": true,
+        "groupingId": "GroupExampleHDP"
+      },
+      {
+        "reference": {
+          "reference": "Patient/patient-jane-smith-example"
+        },
+        "name": "Patient - Jane Smith",
+        "description": "Example of a patient with pregnancy-induced hypertension.",
+        "exampleBoolean": true,
+        "groupingId": "GroupExampleHDP"
+      },
+      {
+        "reference": {
+          "reference": "Patient/patient-child-jane-smith-example"
+        },
+        "name": "Patient - second child of Jane Smith example",
+        "description": "Example of a child associated with a pregnancy-induced hypertension.",
+        "exampleBoolean": true,
+        "groupingId": "GroupExampleHDP"
+      },
+      {
+        "reference": {
+          "reference": "ValueSet/pregnancy"
+        },
+        "name": "Pregnancy",
+        "description": "This value set represents values associated with pregnancy conditions diagnoses, outcomes, and state.  This value set is a grouping of 3 value sets: Pregnancy 2.16.840.1.113883.3.526.3.378, Complications of Pregnancy, Childbirth and the Puerperium  2.16.840.1.113883.3.464.1003.111.12.1012, and Complications of Pregnancy, Childbirth and the Puerperium (ICD 9) 2.16.840.1.113883.3.464.1003.111.11.1021 which contain SNOMED CT, and ICD-9/10 codes.  Please see VSAC (https://vsac.nlm.nih.gov/) for the latest expansion of these value sets.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "ValueSet/PregnancyNonLive"
+        },
+        "name": "Pregnancy Non-Live",
+        "description": "This value set represents conditions and diagnoses that identify non live births or deliveries such as fetal death, abortions or miscarriages.  This value set contains a grouping of two value sets:  Non Live Birth Diagnosis 2.16.840.1.113762.1.4.1166.137 which contains ICD-10 and SNOMED CT values and Non Live Birth CPT Procedures  2.16.840.1.113762.1.4.1166.127 indicating non-live births (i.e., ectopic pregnancies, intrauterine fetal demise, early pregnancy loss, abortion).  Please see VSAC (https://vsac.nlm.nih.gov/) for the latest expansion of these value sets.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "ValueSet/PregnancyProcedureDelivery"
+        },
+        "name": "Pregnancy Procedure Delivery",
+        "description": "This pregnancy procedure delivery value set defines delivery and live birth procedures such as vaginal, cesarean and forcep deliveries.  This is a grouping value set  which includes two value sets: Delivery and Live Births 2.16.840.1.113883.3.464.1003.111.12.1015 and Delivery Procedures 2.16.840.1.113762.1.4.1078.5 which contains SNOMED CT, ICD10PCS codes. Please see VSAC (https://vsac.nlm.nih.gov/) for the latest code expansion.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "ValueSet/PregnancyProcedureDelivery-CPT"
+        },
+        "name": "Pregnancy Procedure Delivery CPT",
+        "description": "This ValueSet contains coded concepts from CPT CodeSystem that pertain to delivery procedures",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "RelatedPerson/relatedperson-child-peter-doe-example"
+        },
+        "name": "Related Person - child of Allison Doe example",
+        "description": "Example of a RelatedPerson associated with a case of pregnancy-associated maternal death.",
+        "exampleBoolean": true,
+        "groupingId": "GroupExamplePAMD"
+      },
+      {
+        "reference": {
+          "reference": "RelatedPerson/relatedperson-jane-smith-example"
+        },
+        "name": "Related Person - child of Jane Smith example",
+        "description": "Example of a RelatedPerson file associated with a mother with pregnancy-induced hypertension.",
+        "exampleBoolean": true,
+        "groupingId": "GroupExampleHDP"
+      },
+      {
+        "reference": {
+          "reference": "RelatedPerson/relatedperson-child-bobby-doe-example"
+        },
+        "name": "RelatedPerson - child of Allison Doe example",
+        "description": "Example of a RelatedPerson for a child associated with a case pregnancy-associated maternal death.",
+        "exampleBoolean": true,
+        "groupingId": "GroupExamplePAMD"
+      },
+      {
+        "reference": {
+          "reference": "ValueSet/hypertensive-disorders-pregnancy"
+        },
+        "name": "ValueSet – Hypertensive Disorders of Pregnancy",
+        "description": "This is a grouping value set that includes terms related to hypertensive disorders of pregnancy which include pre-existing hypertension, chronic hypertension, hypertensive chronic kidney disease, essential hypertension, hypertension diagnosed during the course of pregnancy and diagnoses of pre-eclampsia and eclampsia.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "ValueSet/hypertensive-disorders-pregnancy-ICD"
+        },
+        "name": "ValueSet – Hypertensive Disorders of Pregnancy ICD",
+        "description": "This value set includes terms related to hypertensive disorders of pregnancy which include pre-existing hypertension, chronic hypertension, hypertensive chronic kidney disease, essential hypertension, hypertension diagnosed during the course of pregnancy and diagnoses of pre-eclampsia and eclampsia.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "ValueSet/hypertensive-disorders-pregnancy-SNOMED"
+        },
+        "name": "ValueSet – Hypertensive Disorders of Pregnancy SNOMED CT",
+        "description": "This value set includes terms related to hypertensive disorders of pregnancy which include pre-existing hypertension, chronic hypertension, hypertensive chronic kidney disease, essential hypertension, hypertension diagnosed during the course of pregnancy and diagnoses of pre-eclampsia and eclampsia.",
+        "exampleBoolean": false
+      }
+    ],
+    "page": {
+      "nameUrl": "toc.html",
+      "title": "Table of Contents",
+      "generation": "html",
+      "page": [
+        {
+          "nameUrl": "index.html",
+          "title": "Home",
+          "generation": "markdown"
+        },
+        {
+          "nameUrl": "clinical_quality_framework_for_research.html",
+          "title": "Clinical Quality Framework for Research",
+          "generation": "markdown"
+        },
+        {
+          "nameUrl": "downloads.html",
+          "title": "Downloads",
+          "generation": "markdown"
+        },
+        {
+          "nameUrl": "research_considerations.html",
+          "title": "Research Considerations",
+          "generation": "markdown"
+        },
+        {
+          "nameUrl": "this_specification.html",
+          "title": "This Specification",
+          "generation": "markdown"
+        }
+      ]
+    },
+    "parameter": [
+      {
+        "code": "copyrightyear",
+        "value": "2025"
+      },
+      {
+        "code": "releaselabel",
+        "value": "STU 1.0.0"
+      },
+      {
+        "code": "ballot-url",
+        "value": "http://hl7.org/fhir/us/mihr/2022May"
+      },
+      {
+        "code": "ci-build",
+        "value": "http://build.fhir.org/ig/HL7/fhir-mmm-ig"
+      },
+      {
+        "code": "vcs-repository",
+        "value": "https://github.com/HL7/fhir-mmm-ig"
+      },
+      {
+        "code": "ig-wg",
+        "value": "pher"
+      },
+      {
+        "code": "path-history",
+        "value": "http://hl7.org/fhir/us/mihr/history.html"
+      }
+    ]
+  }
+}

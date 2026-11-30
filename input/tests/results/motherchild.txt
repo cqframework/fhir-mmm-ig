@@ -1,0 +1,13 @@
+CQL: /Users/thomasloudiana/workspace/fhir-mmm-ig/input/cql
+Extension version: 1.0.0
+Clinical Reasoning version: 4.13.0
+Engine version: 5.5.0
+Language Server version: 5.0.0
+Translator version: 5.5.0
+Terminology: /Users/thomasloudiana/workspace/fhir-mmm-ig/input/vocabulary/valueset
+Test cases:
+patient-jane-smith-example - /Users/thomasloudiana/workspace/fhir-mmm-ig/input/tests/motherchild/patient-jane-smith-example
+
+Error=Library motherchild was included with version null, but id: motherchild2 and version 1.0.0 of the library was found.
+
+elapsed: 0.677 seconds

@@ -1,0 +1,28 @@
+{
+  "resourceType": "Observation",
+  "id": "observation-child-john-smith-example",
+  "meta": {
+    "versionId": "2",
+    "lastUpdated": "2022-03-15T19:44:07.305+00:00",
+    "source": "#6e8TbvYYQXBdERa1",
+    "profile": [
+      "http://hl7.org/fhir/us/vr-common-library/StructureDefinition/Observation-apgar-score"
+    ]
+  },
+  "status": "final",
+  "code": {
+    "coding": [
+      {
+        "code": "9274-2",
+        "system": "http://loinc.org",
+        "display": "5 minute Apgar Score"
+      }
+    ],
+    "text": "5 minute Apgar Score"
+  },
+  "subject": {
+    "reference": "Patient/patient-child-john-smith-example",
+    "display": "John Smith"
+  },
+  "valueInteger": 7
+}
