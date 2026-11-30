@@ -1,0 +1,110 @@
+{
+  "resourceType": "RelatedPerson",
+  "id": "relatedperson-child-bobby-doe-example",
+  "meta": {
+    "versionId": "2",
+    "lastUpdated": "2022-03-15T17:14:37.192+00:00",
+    "source": "#ByORq5qw5vkiQs6k",
+    "profile": [
+      "http://hl7.org/fhir/us/vr-common-library/StructureDefinition/RelatedPerson-mother-gestational"
+    ]
+  },
+  "relationship": [
+    {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-RoleCode",
+          "code": "GESTM",
+          "display": "gestational mother"
+        }
+      ],
+      "text": "mother"
+    }
+  ],
+  "extension": [
+    {
+      "extension": [
+        {
+          "url": "ombCategory",
+          "valueCoding": {
+            "code": "2054-5",
+            "system": "urn:oid:2.16.840.1.113883.6.238",
+            "display": "Black or African American"
+          }
+        },
+        {
+          "url": "text",
+          "valueString": "Black or African America"
+        }
+      ],
+      "url": "http://hl7.org/fhir/us/core/StructureDefinition/us-core-race"
+    },
+    {
+      "extension": [
+        {
+          "url": "ombCategory",
+          "valueCoding": {
+            "code": "2135-2",
+            "system": "urn:oid:2.16.840.1.113883.6.238",
+            "display": "Hispanic or Latino"
+          }
+        },
+        {
+          "url": "text",
+          "valueString": "Hispanic or Latino"
+        }
+      ],
+      "url": "http://hl7.org/fhir/us/core/StructureDefinition/us-core-ethnicity"
+    }
+  ],
+  "active": true,
+  "patient": {
+    "reference": "Patient/patient-child-bobby-doe-example",
+    "display": "Patient - Bobby Doe"
+  },
+  "name": [
+    {
+      "id": "CI-12742728-1",
+      "use": "official",
+      "text": "DOE, ALLISON",
+      "family": "DOE",
+      "given": [
+        "ALLISON"
+      ],
+      "period": {
+        "start": "2021-01-03T11:01:29.000Z"
+      }
+    }
+  ],
+  "telecom": [
+    {
+      "id": "CI-PH-29822997-7",
+      "system": "phone",
+      "value": "5555555555",
+      "use": "mobile",
+      "rank": 1,
+      "period": {
+        "start": "2021-01-03T11:01:29.000Z"
+      }
+    }
+  ],
+  "gender": "female",
+  "birthDate": "1999-09-16",
+  "address": [
+    {
+      "id": "CI-24327194-0",
+      "use": "home",
+      "text": "2801 ANY \nANY, MO 64117\nUS",
+      "line": [
+        "2801 ANY"
+      ],
+      "city": "ANY",
+      "state": "MO",
+      "postalCode": "64117",
+      "country": "US",
+      "period": {
+        "start": "2021-01-03T11:01:29.000Z"
+      }
+    }
+  ]
+}

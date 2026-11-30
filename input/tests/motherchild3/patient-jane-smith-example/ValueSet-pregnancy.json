@@ -1,0 +1,36 @@
+{
+  "resourceType": "ValueSet",
+  "status": "draft",
+  "name": "Pregnancy",
+  "id": "pregnancy",
+  "title": "Pregnancy",
+  "description": "This value set represents values associated with pregnancy conditions diagnoses, outcomes, and state.  This value set is a grouping of 3 value sets: Pregnancy 2.16.840.1.113883.3.526.3.378, Complications of Pregnancy, Childbirth and the Puerperium  2.16.840.1.113883.3.464.1003.111.12.1012, and Complications of Pregnancy, Childbirth and the Puerperium (ICD 9) 2.16.840.1.113883.3.464.1003.111.11.1021 which contain SNOMED CT, and ICD-9/10 codes.  Please see VSAC (https://vsac.nlm.nih.gov/) for the latest expansion of these value sets.",
+  "url": "http://hl7.org/fhir/us/mihr/ValueSet/pregnancy",
+  "meta": {
+    "versionId": "7",
+    "lastUpdated": "2022-10-05T17:07:05.848+00:00",
+    "source": "#lAJ44QbnbHOF4qRx"
+  },
+  "experimental": false,
+  "purpose": "The purpose of this value set is to define pregnancy conditions diagnoses, outcomes, and states.",
+  "copyright": "SNOMED CT and ICD-9/10 codes",
+  "compose": {
+    "include": [
+      {
+        "valueSet": [
+          "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.526.3.378"
+        ]
+      },
+      {
+        "valueSet": [
+          "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.464.1003.111.11.1021"
+        ]
+      },
+      {
+        "valueSet": [
+          "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.464.1003.111.12.1012"
+        ]
+      }
+    ]
+  }
+}

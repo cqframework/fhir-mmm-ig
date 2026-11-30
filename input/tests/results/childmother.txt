@@ -1,0 +1,16 @@
+CQL: /Users/thomasloudiana/workspace/fhir-mmm-ig/input/cql
+Extension version: 1.0.0
+Clinical Reasoning version: 4.13.0
+Engine version: 5.5.0
+Language Server version: 5.0.0
+Translator version: 5.5.0
+Terminology: /Users/thomasloudiana/workspace/fhir-mmm-ig/input/vocabulary/valueset
+Test cases:
+patient-child-john-smith-example - /Users/thomasloudiana/workspace/fhir-mmm-ig/input/tests/childmother/patient-child-john-smith-example
+
+Mother Conditions=[Condition(id=condition-miscarriage-birth-allison-doe-example), Condition(id=mother-gestational-hypertension)]
+Mother Patient=Patient(id=patient-jane-smith-example)
+Mother Related Person=RelatedPerson(id=relatedperson-jane-smith-example)
+Patient=Patient(id=patient-child-john-smith-example)
+
+elapsed: 1.631 seconds

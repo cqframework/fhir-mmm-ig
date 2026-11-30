@@ -1,0 +1,23 @@
+CQL: /Users/thomasloudiana/workspace/fhir-mmm-ig/input/cql
+Extension version: 1.0.0
+Clinical Reasoning version: 4.13.0
+Engine version: 5.5.0
+Language Server version: 5.0.0
+Translator version: 5.5.0
+Terminology: /Users/thomasloudiana/workspace/fhir-mmm-ig/input/vocabulary/valueset
+Test cases:
+patient-jane-smith-example - /Users/thomasloudiana/workspace/fhir-mmm-ig/input/tests/motherchild2/patient-jane-smith-example
+
+Child Conditions=[]
+Child Patient Ids=[patient-child-john-smith-example]
+Child Patients=[Patient(id=patient-child-john-smith-example)]
+Children With Jaundice=[]
+Children With Jaundice Ids=[]
+Jaundice Subject Ids=[]
+Mother RelatedPerson Ids=null
+Mother RelatedPersons=[]
+Number of Children=0
+Number of Children With Jaundice=0
+Patient=Patient(id=patient-child-john-smith-example)
+
+elapsed: 0.698 seconds
